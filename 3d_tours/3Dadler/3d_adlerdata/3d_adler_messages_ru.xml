@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+<!-- ************************ -->
+<!--         Messages         -->
+<!-- ************************ -->
+
+  <data name="ru_project_title"><![CDATA[Adler]]></data>
+
+
+
+  <data name="ru_pano40_title"><![CDATA[Въезд]]></data>
+  <data name="ru_spotpolygon147_tooltip"><![CDATA[т/с на АВК, Ду200 (в коробе)]]></data>
+  <data name="ru_spotpolygon149_tooltip"><![CDATA[т/с на склад, Ду65]]></data>
+  <data name="ru_spotpolygon154_tooltip"><![CDATA[т/с на Старое ТБ, Ду100 (в коробе)]]></data>
+  <data name="ru_spotpolygon248_tooltip"><![CDATA[Старая котельная]]></data>
+  <data name="ru_spotpolygon249_tooltip"><![CDATA[Площадка новой котельной]]></data>
+
+
+  <data name="ru_pano37_title"><![CDATA[R0010254]]></data>
+
+
+  <data name="ru_pano38_title"><![CDATA[R0010255]]></data>
+
+
+  <data name="ru_pano39_title"><![CDATA[R0010256]]></data>
+
+
+  <data name="ru_pano41_title"><![CDATA[Старый СТТ]]></data>
+  <data name="ru_spotpolygon150_tooltip"><![CDATA[т/с на РСУ, Ду100]]></data>
+  <data name="ru_spotpolygon246_tooltip"><![CDATA[Старая котельная]]></data>
+
+
+  <data name="ru_pano42_title"><![CDATA[Котельная 1]]></data>
+  <data name="ru_spotpolygon145_tooltip"><![CDATA[т/с на профилакторий, РММ. Ду150]]></data>
+  <data name="ru_spotpolygon151_tooltip"><![CDATA[т/с На ЦРП, Ду65]]></data>
+  <data name="ru_spotpolygon155_tooltip"><![CDATA[Источник воды В1.1, 4кгс/см2]]></data>
+
+
+  <data name="ru_pano43_title"><![CDATA[Котельная 2]]></data>
+  <data name="ru_spotpolygon146_tooltip"><![CDATA[т/с на ЦРП, Ду65]]></data>
+  <data name="ru_spotpolygon250_tooltip"><![CDATA[Старые ЛОСы]]></data>
+
+
+  <data name="ru_pano44_title"><![CDATA[ЛОСы]]></data>
+  <data name="ru_spotpolygon156_tooltip"><![CDATA[Речка-слив]]></data>
+  <data name="ru_spotpolygon247_tooltip"><![CDATA[Сущ. ЛОСы (под демонтаж)]]></data>
+
+
+  <data name="ru_pano45_title"><![CDATA[R0010262]]></data>
+
+
+  <data name="ru_pano46_title"><![CDATA[R0010263]]></data>
+
+
+  <data name="ru_pano47_title"><![CDATA[R0010264]]></data>
+
+
+	<data name="ru_spotmap234_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap235_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap236_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap237_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap238_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap239_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap240_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap241_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap242_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap243_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap244_tooltip"><![CDATA[]]></data>
+
+
+
+
+  <data name="ru_controlBar_dpadprevSceneTip"><![CDATA[Previous panorama]]></data>
+  <data name="ru_controlBar_dpadnextSceneTip"><![CDATA[Next panorama]]></data>
+  <data name="ru_controlBar_dpadzoomInTip"><![CDATA[Zoom in]]></data>
+  <data name="ru_controlBar_dpadzoomOutTip"><![CDATA[Zoom out]]></data>
+  <data name="ru_controlBar_dpadmoveLeftTip"><![CDATA[Move left]]></data>
+  <data name="ru_controlBar_dpadmoveRightTip"><![CDATA[Move right]]></data>
+  <data name="ru_controlBar_dpadmoveUpTip"><![CDATA[Move up]]></data>
+  <data name="ru_controlBar_dpadmoveDownTip"><![CDATA[Move down]]></data>
+  <data name="ru_controlBar_dpadopenFsTip"><![CDATA[Enter fullscreen]]></data>
+  <data name="ru_controlBar_dpadcloseFsTip"><![CDATA[Exit fullscreen]]></data>
+  <data name="ru_controlBar_dpadautorotateOnTip"><![CDATA[Start autorotation]]></data>
+  <data name="ru_controlBar_dpadautorotateOffTip"><![CDATA[Stop autorotation]]></data>
+  <data name="ru_controlBar_dpaddisplayHelpTip"><![CDATA[Show help screen]]></data>
+  <data name="ru_controlBar_dpadhideHelpTip"><![CDATA[Hide help screen]]></data>
+  <data name="ru_controlBar_dpaddisplayControlsTip"><![CDATA[Show controls]]></data>
+  <data name="ru_controlBar_dpadhideControlsTip"><![CDATA[Hide controls]]></data>
+  <data name="ru_controlBar_dpadctrlmodeDragTip"><![CDATA[Change control mode]]></data>
+  <data name="ru_controlBar_dpadctrlmodeMoveTip"><![CDATA[Change control mode]]></data>
+
+
+  <data name="ru_vr_setup_hmd0"><![CDATA[SELECT YOUR HMD]]></data>
+  <data name="ru_vr_setup_advanced"><![CDATA[ADVANCED SETTINGS]]></data>
+  <data name="ru_vr_setup_title"><![CDATA[WEB VR SETTINGS]]></data>
+  <data name="ru_vr_setup_dvn1"><![CDATA[Device:]]></data>
+  <data name="ru_vr_setup_siz1"><![CDATA[Screen size:]]></data>
+  <data name="ru_vr_setup_ipd1"><![CDATA[IPD:]]></data>
+  <data name="ru_vr_setup_hmd1"><![CDATA[HMD:]]></data>
+  <data name="ru_vr_setup_hmd3"><![CDATA[Customize]]></data>
+  <data name="ru_vr_setup_cal"><![CDATA[Calibrate gyroscope]]></data>
+  <data name="ru_vr_setup_sav"><![CDATA[SAVE]]></data>
+  <data name="ru_vr_setup_rst"><![CDATA[RESET]]></data>
+  <data name="ru_vr_setup_simple"><![CDATA[SIMPLE]]></data>
+  <data name="ru_vr_setup_cls"><![CDATA[CLOSE]]></data>
+  <data name="ru_vr_setup_m31"><![CDATA[HMD SETTINGS]]></data>
+  <data name="ru_vr_setup_fov1"><![CDATA[FOV:]]></data>
+  <data name="ru_vr_setup_dst1"><![CDATA[Distortion:]]></data>
+  <data name="ru_vr_setup_d2tx"><![CDATA[Distortion 2:]]></data>
+  <data name="ru_vr_setup_vig1"><![CDATA[Vignette:]]></data>
+  <data name="ru_vr_setup_cac1"><![CDATA[Chromatic aberration:]]></data>
+  <data name="ru_vr_setup_olp1"><![CDATA[Overlap:]]></data>
+  <data name="ru_vr_setup_m35"><![CDATA[RETURN]]></data>
+  <data name="ru_vr_setup_cb1"><![CDATA[GYROSCOPE]]></data>
+  <data name="ru_vr_setup_cb2"><![CDATA[Place the device on a flat and[br]stable surface and tab CALIBRATE[br]to correct a gyroscope drifting.]]></data>
+  <data name="ru_vr_setup_cb3"><![CDATA[CALIBRATE]]></data>
+  <data name="ru_vr_setup_cb4"><![CDATA[RESET]]></data>
+  <data name="ru_vr_setup_cb5"><![CDATA[RETURN]]></data>
+  <data name="ru_vr_setup_cb6"><![CDATA[Calibrating...]]></data>
+  <data name="ru_vr_setup_cb7"><![CDATA[Successful calibration]]></data>
+  <data name="ru_vr_setup_cb8"><![CDATA[Calibration failed]]></data>
+  <data name="ru_vr_setup_unavailable"><![CDATA[VR mode[br]is unavailable on your device]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>

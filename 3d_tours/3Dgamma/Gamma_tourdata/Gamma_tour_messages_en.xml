@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+<!-- ************************ -->
+<!--         Messages         -->
+<!-- ************************ -->
+
+  <data name="en_project_title"><![CDATA[New Project]]></data>
+
+
+
+  <data name="en_pano9_title"><![CDATA[R0010427_20240722155255]]></data>
+  <data name="en_spotpolygon474_tooltip"><![CDATA[ВХОД]]></data>
+
+
+  <data name="en_pano11_title"><![CDATA[R0010429_20240722155518]]></data>
+  <data name="en_spotpolygon165_tooltip"><![CDATA[ВХОД]]></data>
+
+
+  <data name="en_pano12_title"><![CDATA[R0010430_20240722155612]]></data>
+
+
+  <data name="en_pano13_title"><![CDATA[R0010431_20240722155659]]></data>
+
+
+  <data name="en_pano14_title"><![CDATA[R0010432_20240722155758]]></data>
+
+
+  <data name="en_pano15_title"><![CDATA[R0010433_20240722155919]]></data>
+
+
+  <data name="en_pano16_title"><![CDATA[R0010434_20240722160031]]></data>
+
+
+  <data name="en_pano18_title"><![CDATA[R0010436_20240722160250]]></data>
+  <data name="en_spotpolygon163_tooltip"><![CDATA[ВХОД]]></data>
+
+
+  <data name="en_pano19_title"><![CDATA[R0010437_20240722160348]]></data>
+
+
+  <data name="en_pano20_title"><![CDATA[R0010438_20240722160447]]></data>
+
+
+  <data name="en_pano21_title"><![CDATA[R0010439_20240722160537]]></data>
+
+
+  <data name="en_pano22_title"><![CDATA[R0010440_20240722160647]]></data>
+
+
+  <data name="en_pano23_title"><![CDATA[R0010441_20240722160758]]></data>
+
+
+  <data name="en_pano39_title"><![CDATA[R0010442_20240722162425]]></data>
+  <data name="en_spotpolygon166_tooltip"><![CDATA[ВЫХОД]]></data>
+  <data name="en_spotpolygon167_tooltip"><![CDATA[ЩС]]></data>
+
+
+  <data name="en_pano40_title"><![CDATA[R0010443_20240722163646]]></data>
+  <data name="en_spotpolygon170_tooltip"><![CDATA[ЩС]]></data>
+  <data name="en_spotpolygon171_tooltip"><![CDATA[ВЫХОД]]></data>
+
+
+  <data name="en_pano41_title"><![CDATA[R0010444_20240722163807]]></data>
+
+
+  <data name="en_pano42_title"><![CDATA[R0010445_20240722163920]]></data>
+  <data name="en_spotpolygon176_tooltip"><![CDATA[ЩС]]></data>
+  <data name="en_spotpolygon177_tooltip"><![CDATA[ВЫХОД]]></data>
+  <data name="en_spotpolygon178_tooltip"><![CDATA[ЩУК1]]></data>
+  <data name="en_spotpolygon179_tooltip"><![CDATA[ЩУУРГ]]></data>
+
+
+  <data name="en_pano43_title"><![CDATA[R0010446_20240722164023]]></data>
+  <data name="en_spotpolygon180_tooltip"><![CDATA[ЩУУРГ]]></data>
+  <data name="en_spotpolygon181_tooltip"><![CDATA[ЩС]]></data>
+  <data name="en_spotpolygon182_tooltip"><![CDATA[ВЫХОД]]></data>
+
+
+  <data name="en_pano44_title"><![CDATA[R0010448_20240722164313]]></data>
+
+
+  <data name="en_pano45_title"><![CDATA[R0010450_20240722164522]]></data>
+  <data name="en_spotpolygon187_tooltip"><![CDATA[ЩУУРГ]]></data>
+
+
+  <data name="en_pano46_title"><![CDATA[R0010452_20240722164847]]></data>
+  <data name="en_spotpolygon192_tooltip"><![CDATA[ЩА]]></data>
+
+
+  <data name="en_pano47_title"><![CDATA[R0010453_20240722164957]]></data>
+
+
+  <data name="en_pano48_title"><![CDATA[R0010454_20240722165117]]></data>
+  <data name="en_spotpolygon197_tooltip"><![CDATA[ЩА]]></data>
+  <data name="en_spotpolygon198_tooltip"><![CDATA[ЩСН]]></data>
+
+
+  <data name="en_pano49_title"><![CDATA[R0010455_20240722165225]]></data>
+  <data name="en_spotpolygon208_tooltip"><![CDATA[ЩСН]]></data>
+
+
+  <data name="en_pano50_title"><![CDATA[R0010456_20240722165347]]></data>
+  <data name="en_spotpolygon201_tooltip"><![CDATA[ЩСН]]></data>
+
+
+  <data name="en_pano51_title"><![CDATA[R0010458_20240722165612]]></data>
+
+
+  <data name="en_pano52_title"><![CDATA[R0010459_20240722165723]]></data>
+
+
+  <data name="en_pano53_title"><![CDATA[R0010460_20240722165827]]></data>
+  <data name="en_spotpolygon212_tooltip"><![CDATA[ЩУУРТ]]></data>
+  <data name="en_spotpolygon213_tooltip"><![CDATA[ЩСП]]></data>
+  <data name="en_spotpolygon214_tooltip"><![CDATA[ЩУК2]]></data>
+
+
+  <data name="en_pano54_title"><![CDATA[R0010461_20240722165925]]></data>
+
+
+  <data name="en_pano71_title"><![CDATA[R0010442_20240722162425]]></data>
+  <data name="en_spotpolygon242_tooltip"><![CDATA[ЩС]]></data>
+  <data name="en_spotpolygon243_tooltip"><![CDATA[ВЫХОД]]></data>
+
+
+  <data name="en_pano72_title"><![CDATA[R0010443_20240722163646]]></data>
+  <data name="en_spotpolygon239_tooltip"><![CDATA[ЩС]]></data>
+  <data name="en_spotpolygon240_tooltip"><![CDATA[ВЫХОД]]></data>
+
+
+  <data name="en_pano73_title"><![CDATA[R0010444_20240722163807]]></data>
+
+
+  <data name="en_pano74_title"><![CDATA[R0010445_20240722163920]]></data>
+  <data name="en_spotpolygon236_tooltip"><![CDATA[ЩУК1]]></data>
+  <data name="en_spotpolygon689_tooltip"><![CDATA[ЩС]]></data>
+  <data name="en_spotpolygon690_tooltip"><![CDATA[ВЫХОД]]></data>
+
+
+  <data name="en_pano75_title"><![CDATA[R0010446_20240722164023]]></data>
+
+
+  <data name="en_pano76_title"><![CDATA[R0010448_20240722164313]]></data>
+
+
+  <data name="en_pano77_title"><![CDATA[R0010450_20240722164522]]></data>
+  <data name="en_spotpolygon233_tooltip"><![CDATA[ЩУУРГ]]></data>
+
+
+  <data name="en_pano78_title"><![CDATA[R0010452_20240722164847]]></data>
+  <data name="en_spotpolygon230_tooltip"><![CDATA[ЩА]]></data>
+
+
+  <data name="en_pano79_title"><![CDATA[R0010453_20240722164957]]></data>
+
+
+  <data name="en_pano80_title"><![CDATA[R0010454_20240722165117]]></data>
+  <data name="en_spotpolygon226_tooltip"><![CDATA[ЩСН]]></data>
+  <data name="en_spotpolygon227_tooltip"><![CDATA[ЩА]]></data>
+
+
+  <data name="en_pano81_title"><![CDATA[R0010455_20240722165225]]></data>
+  <data name="en_spotpolygon220_tooltip"><![CDATA[ЩСН]]></data>
+
+
+  <data name="en_pano82_title"><![CDATA[R0010456_20240722165347]]></data>
+  <data name="en_spotpolygon223_tooltip"><![CDATA[ЩСН]]></data>
+
+
+  <data name="en_pano83_title"><![CDATA[R0010458_20240722165612]]></data>
+
+
+  <data name="en_pano84_title"><![CDATA[R0010459_20240722165723]]></data>
+
+
+  <data name="en_pano103_title"><![CDATA[R0010429_20240722155518]]></data>
+
+
+  <data name="en_pano104_title"><![CDATA[R0010430_20240722155612]]></data>
+
+
+  <data name="en_pano105_title"><![CDATA[R0010431_20240722155659]]></data>
+
+
+  <data name="en_pano106_title"><![CDATA[R0010432_20240722155758]]></data>
+
+
+  <data name="en_pano108_title"><![CDATA[R0010434_20240722160031]]></data>
+
+
+  <data name="en_pano110_title"><![CDATA[R0010436_20240722160250]]></data>
+  <data name="en_spotpolygon164_tooltip"><![CDATA[ВХОД]]></data>
+
+
+  <data name="en_pano111_title"><![CDATA[R0010437_20240722160348]]></data>
+
+
+  <data name="en_pano112_title"><![CDATA[R0010438_20240722160447]]></data>
+
+
+  <data name="en_pano113_title"><![CDATA[R0010439_20240722160537]]></data>
+
+
+  <data name="en_pano114_title"><![CDATA[R0010440_20240722160647]]></data>
+
+
+  <data name="en_pano692_title"><![CDATA[R0010427_20240722155255]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>

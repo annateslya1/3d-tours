@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano version="1.17">
+
+    
+  <!-- Spot Style - Default Point Spot Style 1 -->
+  <style name="IconDefaultPointSpotStyle1"
+         url="%FIRSTXML%/spots/hotspot_direction_user_defaultpoint0.png"
+         visible="false"
+
+
+         rotate="270"
+         onhover="onhoverIconDefaultPointSpotStyle1"
+         onout="onoutIconDefaultPointSpotStyle1"
+         height="100"
+         width="100"
+         />
+  <action name="onhoverIconDefaultPointSpotStyle1">
+    showtooltip(hotspot);
+  </action>
+  <action name="onoutIconDefaultPointSpotStyle1">
+    hideTooltip();
+
+
+
+  </action>
+
+  
+  <!-- Spot Style - Полигон1 -->
+  <style name="PolygonПолигон1"
+           visible="false"
+           borderwidth="0"
+           borderwidthhover="4"
+           bordercolor="0xff8c00" borderalpha="1"
+           fillcolor="0xffaa00"   fillalpha="0.517647058823529"
+           bordercolorhover="0xff8c00" borderalphahover="1"
+           fillcolorhover="0xffaa00"   fillalphahover="0.517647058823529"
+           capture="false"
+           onhover="onhoverPolygonПолигон1"
+           onover="onoverPolygonПолигон1"
+           onout="onoutPolygonПолигон1"
+           alturl="%FIRSTXML%/spots/default_spot_user_defaultpolygon0.png"
+           altscale="1.0"
+           frame="0"
+           lastframe="19"
+           frameheight="64"
+           framewidth="64"
+           altonloaded="setdefaultanimatedspotframe();startspotanimation(0.1);"
+           />
+  <action name="onhoverPolygonПолигон1">
+    showTooltip(hotspot);
+  </action>
+  <action name="onoverPolygonПолигон1">pauseautorotation();
+  </action>
+  <action name="onoutPolygonПолигон1">
+    hideTooltip();resumeautorotation();
+  </action>
+
+</krpano>

